@@ -121,6 +121,7 @@ DEFAULT_PACKAGES = [
     "quarkpan",
     "quien",
     "rea",
+    "seccart2",
     "seekey",
     "uipro-cli",
     "winpodx-bin",
